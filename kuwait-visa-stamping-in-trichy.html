@@ -804,56 +804,212 @@ function toggleKuwaitVisaSample() {
 
 <style>
 
-.embassy-attestation-frame{
-    background:#ffffff;
-    border:3px solid #0b4a8b;
-    border-radius:16px;
-    padding:35px;
-    position:relative;
-    box-shadow:0 10px 35px rgba(0,0,0,0.08);
-    line-height:1.9;
-    font-size:17px;
-    color:#444;
+/* =========================================
+   AL-MIRAAJ INTERNATIONAL
+   KUWAIT VISA - PREMIUM INFORMATION CARDS
+========================================= */
+
+.kuwait-info-section{
+    padding:20px 0 30px;
 }
 
-.embassy-attestation-frame:before{
-    content:"";
-    position:absolute;
-    top:12px;
-    left:12px;
-    right:12px;
-    bottom:12px;
-    border:1px solid #d4af37;
+/* Main heading */
+
+.kuwait-section-title{
+    color:#0b4a8b;
+    font-size:32px;
+    font-weight:800;
+    line-height:1.3;
+    margin-bottom:12px;
+}
+
+.kuwait-section-subtitle{
+    color:#6b7280;
+    font-size:16px;
+    max-width:850px;
+    margin:0 auto;
+    line-height:1.7;
+}
+
+.kuwait-title-line{
+    width:75px;
+    height:4px;
+    background:#d4af37;
     border-radius:10px;
-    pointer-events:none;
+    margin:18px auto 22px;
 }
 
-.frame-title{
-    display:inline-block;
-    background:linear-gradient(135deg,#0b4a8b,#0d62b8);
-    color:#fff;
-    padding:10px 22px;
-    border-radius:30px;
+/* Equal-height card grid */
+
+.kuwait-card-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-auto-rows:1fr;
+    align-items:stretch;
+    gap:24px;
+    margin-top:35px;
+}
+
+/* Premium information cards */
+
+.kuwait-info-card{
+    background:#ffffff;
+    border:1px solid #dce5ef;
+    border-top:4px solid #0b4a8b;
+    border-radius:12px;
+    padding:27px 28px;
+    height:100%;
+    min-width:0;
+    display:flex;
+    flex-direction:column;
+    box-shadow:0 5px 22px rgba(11,45,80,0.07);
+    transition:transform .3s ease, box-shadow .3s ease;
+}
+
+.kuwait-info-card:hover{
+    transform:translateY(-4px);
+    border-top-color:#d4af37;
+    box-shadow:0 10px 28px rgba(11,45,80,0.12);
+}
+
+.kuwait-card-heading{
+    color:#0b4a8b;
     font-size:20px;
-    font-weight:700;
-    margin-bottom:20px;
-    box-shadow:0 4px 15px rgba(11,74,139,0.25);
+    font-weight:750;
+    line-height:1.4;
+    margin-bottom:16px;
+    padding-bottom:12px;
+    border-bottom:1px solid #e7edf3;
 }
 
-.embassy-attestation-frame strong{
+.kuwait-card-number{
+    color:#c49a24;
+    margin-right:8px;
+    font-weight:800;
+}
+
+.kuwait-info-card p{
+    color:#505b68;
+    font-size:15px;
+    line-height:1.8;
+    margin-bottom:12px;
+}
+
+.kuwait-info-card strong{
+    color:#174c7c;
+    font-weight:700;
+}
+
+.kuwait-info-card ul{
+    padding-left:20px;
+    margin:8px 0 0;
+}
+
+.kuwait-info-card li{
+    color:#505b68;
+    font-size:14px;
+    line-height:1.8;
+    margin-bottom:7px;
+}
+
+.kuwait-info-card li::marker{
+    color:#c49a24;
+}
+
+/* Quick facts section */
+
+.kuwait-facts-frame{
+    margin-top:35px;
+    background:#f8fafc;
+    border:1px solid #dce5ef;
+    border-left:5px solid #0b4a8b;
+    border-radius:12px;
+    padding:28px 30px;
+    box-shadow:0 5px 20px rgba(11,45,80,0.05);
+}
+
+.kuwait-facts-title{
+    color:#0b4a8b;
+    font-size:23px;
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+.kuwait-facts-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:16px 30px;
+}
+
+.kuwait-fact{
+    color:#505b68;
+    font-size:14px;
+    line-height:1.7;
+}
+
+.kuwait-fact strong{
     color:#0b4a8b;
 }
 
+.kuwait-bottom-note{
+    color:#6b7280;
+    font-size:14px;
+    line-height:1.8;
+    margin:20px 0 0;
+    padding-top:16px;
+    border-top:1px solid #e0e7ef;
+}
+
+/* Tablet and mobile */
+
 @media(max-width:768px){
 
-    .embassy-attestation-frame{
-        padding:25px;
-        font-size:15px;
-        line-height:1.8;
+    .kuwait-section-title{
+        font-size:25px;
     }
 
-    .frame-title{
-        font-size:17px;
+    .kuwait-section-subtitle{
+        font-size:14px;
+    }
+
+    .kuwait-card-grid{
+        grid-template-columns:1fr;
+        grid-auto-rows:auto;
+        gap:18px;
+    }
+
+    .kuwait-info-card{
+        height:auto;
+        padding:23px;
+    }
+
+    .kuwait-card-heading{
+        font-size:19px;
+    }
+
+    .kuwait-facts-grid{
+        grid-template-columns:1fr;
+        gap:12px;
+    }
+
+    .kuwait-facts-frame{
+        padding:23px;
+    }
+
+    .kuwait-facts-title{
+        font-size:20px;
+    }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+    .kuwait-info-card{
+        transition:none;
+    }
+
+    .kuwait-info-card:hover{
+        transform:none;
     }
 
 }
@@ -861,117 +1017,251 @@ function toggleKuwaitVisaSample() {
 </style>
 
 
+<!-- =========================================
+     KUWAIT VISA STAMPING INFORMATION
+========================================= -->
 
-<body>   
-<!-- Header Section -->
-<section class="container text-center my-5">
-  <h2 class="text-success display-5 fw-bold">Kuwait Visa Stamping in Trichy: Trusted Embassy & Consulate Services</h2>
-  <div class="quote fst-italic text-muted mt-3">
-    "Through Kuwait visa stamping, your Indian documents gain direct acceptance in Kuwait for employment, study, and family settlement."
-  </div>
+<section class="container kuwait-info-section">
+
+    <!-- Main Heading -->
+
+    <div class="text-center mb-4">
+
+        <h2 class="kuwait-section-title">
+            Kuwait Visa Stamping in Trichy
+        </h2>
+
+        <div class="kuwait-title-line"></div>
+
+        <p class="kuwait-section-subtitle">
+            Professional Assistance for Kuwait Work Visa,
+            Employment Visa, Embassy Attestation
+            & Documentation Requirements.
+        </p>
+
+    </div>
+
+
+    <!-- FOUR EQUAL INFORMATION CARDS -->
+
+    <div class="kuwait-card-grid">
+
+
+        <!-- CARD 1 -->
+
+        <article class="kuwait-info-card">
+
+            <h3 class="kuwait-card-heading">
+                <span class="kuwait-card-number">01.</span>
+                About Kuwait Visa Stamping
+            </h3>
+
+            <p>
+                <strong>Kuwait Visa Stamping in Trichy</strong>
+                involves completing the applicable visa documentation
+                and passport endorsement procedures for travel to Kuwait.
+            </p>
+
+            <p>
+                <strong>Almiraaj International</strong> provides
+                professional assistance with Kuwait employment
+                visa documentation, work visa requirements,
+                certificate attestation and related formalities.
+            </p>
+
+            <p>
+                We support applicants from Trichy with document
+                preparation, verification guidance and procedural assistance.
+            </p>
+
+        </article>
+
+
+        <!-- CARD 2 -->
+
+        <article class="kuwait-info-card">
+
+            <h3 class="kuwait-card-heading">
+                <span class="kuwait-card-number">02.</span>
+                Why is Visa Documentation Required?
+            </h3>
+
+            <p>
+                Proper documentation helps applicants meet the
+                requirements applicable to their Kuwait visa category.
+            </p>
+
+            <ul>
+
+                <li>Kuwait employment and work visa requirements</li>
+
+                <li>Family and dependent visa documentation</li>
+
+                <li>Educational and professional certificate attestation</li>
+
+                <li>Passport and visa document verification</li>
+
+                <li>Wafid medical formalities, where applicable</li>
+
+                <li>Embassy attestation and certificate authentication</li>
+
+            </ul>
+
+        </article>
+
+
+        <!-- CARD 3 -->
+
+        <article class="kuwait-info-card">
+
+            <h3 class="kuwait-card-heading">
+                <span class="kuwait-card-number">03.</span>
+                Kuwait Visa Processing Steps
+            </h3>
+
+            <p>
+                The documentation process generally involves
+                the following stages, depending on the visa category:
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>Initial Consultation:</strong>
+                    Understanding visa category and requirements.
+                </li>
+
+                <li>
+                    <strong>Document Verification:</strong>
+                    Checking passport and supporting documents.
+                </li>
+
+                <li>
+                    <strong>Medical Formalities:</strong>
+                    Wafid medical procedures, where required.
+                </li>
+
+                <li>
+                    <strong>Certificate Attestation:</strong>
+                    Coordinating applicable authentication procedures.
+                </li>
+
+                <li>
+                    <strong>Visa Submission:</strong>
+                    Following the applicable visa submission
+                    and stamping procedure.
+                </li>
+
+            </ul>
+
+        </article>
+
+
+        <!-- CARD 4 -->
+
+        <article class="kuwait-info-card">
+
+            <h3 class="kuwait-card-heading">
+                <span class="kuwait-card-number">04.</span>
+                Documents Required
+            </h3>
+
+            <p>
+                The documents required for Kuwait visa processing
+                depend on the visa category and individual circumstances.
+            </p>
+
+            <ul>
+
+                <li>Valid Original Passport</li>
+
+                <li>Kuwait Visa Authorization / Reference Details</li>
+
+                <li>Recent Passport-Size Photographs</li>
+
+                <li>Employment Offer or Contract, where applicable</li>
+
+                <li>Educational Certificates, if required</li>
+
+                <li>Attested Certificates, where required</li>
+
+                <li>Wafid Medical Report, if applicable</li>
+
+                <li>Police Clearance Certificate, if requested</li>
+
+                <li>Other Supporting Documents</li>
+
+            </ul>
+
+        </article>
+
+
+    </div>
+
+
+    <!-- QUICK FACTS -->
+
+    <div class="kuwait-facts-frame">
+
+        <h3 class="kuwait-facts-title">
+            Kuwait Visa Stamping – Quick Facts
+        </h3>
+
+        <div class="kuwait-facts-grid">
+
+            <div class="kuwait-fact">
+                <strong>Visa Categories:</strong><br>
+                Employment, work, family and other applicable visa categories.
+            </div>
+
+            <div class="kuwait-fact">
+                <strong>Processing Time:</strong><br>
+                Depends on visa category, document readiness
+                and the concerned authorities.
+            </div>
+
+            <div class="kuwait-fact">
+                <strong>Certificate Attestation:</strong><br>
+                May be required for educational and other
+                supporting documents.
+            </div>
+
+            <div class="kuwait-fact">
+                <strong>Medical Requirements:</strong><br>
+                Wafid medical examination, where applicable
+                to the visa category.
+            </div>
+
+            <div class="kuwait-fact">
+                <strong>Service Location:</strong><br>
+                Assistance for applicants in Trichy
+                and other parts of Tamil Nadu.
+            </div>
+
+            <div class="kuwait-fact">
+                <strong>Professional Assistance:</strong><br>
+                Document preparation, attestation coordination
+                and visa process guidance.
+            </div>
+
+        </div>
+
+        <p class="kuwait-bottom-note">
+
+            <strong>Almiraaj International</strong> provides
+            professional assistance for Kuwait Visa Stamping
+            in Trichy, Kuwait Work Visa Documentation,
+            Employment Visa Processing Support and Embassy
+            Attestation requirements.
+
+            Contact our team for guidance based on your
+            visa category and document requirements.
+
+        </p>
+
+    </div>
+
 </section>
-
-<!-- Info Cards -->
-<section class="container my-5">
-  <div class="row g-4">
-
-    <!-- Card 1 -->
-    <div class="col-md-6">
-      <div class="card h-100 border-0 shadow-sm bg-light">
-        <div class="card-body">
-          <h4 class="card-title text-primary">About Kuwait Visa Stamping in Trichy</h4>
-          <p>
-            Kuwait visa stamping is the official process of validating your passport and documents through the <strong>Kuwait Embassy in Delhi</strong> or <strong>Kuwait Consulate in Mumbai</strong>. 
-            In <strong>Trichy</strong>, AL‑MIRAAJ provides professional assistance for Kuwait visa stamping, embassy attestation, and GAMCA medical appointments.
-          </p>
-          <p>
-            Whether it’s <strong>employment visas</strong>, <strong>family visas</strong>, or <strong>student visas</strong>, Kuwait visa stamping is mandatory for travel and residency in Kuwait.
-          </p>
-          <!-- SEO Keywords: Kuwait Visa Stamping in Trichy, Kuwait Embassy Attestation in Trichy, Kuwait Consulate Mumbai Visa Stamping, Kuwait Embassy Delhi Visa Stamping -->
-        </div>
-      </div>
-    </div>
-
-    <!-- Card 2 -->
-    <div class="col-md-6">
-      <div class="card h-100 border-0 shadow-sm bg-light">
-        <div class="card-body">
-          <h4 class="card-title text-success">Why is Kuwait Visa Stamping Required?</h4>
-          <p>Kuwait visa stamping validates your documents for direct acceptance in Kuwait. It is essential for:</p>
-          <ul>
-            <li>💼 Employment opportunities in Kuwait</li>
-            <li>🎓 Student admissions and higher studies</li>
-            <li>🏠 Family settlement and dependent visas</li>
-            <li>✈️ Immigration and residency processes</li>
-            <li>🩺 GAMCA medical clearance for Kuwait work visas</li>
-          </ul>
-          <!-- SEO Keywords: Kuwait Visa Stamping Services Trichy, GAMCA Medical Appointment Trichy Kuwait, Kuwait Embassy Attestation -->
-        </div>
-      </div>
-    </div>
-
-    <!-- Card 3 -->
-    <div class="col-md-6">
-      <div class="card h-100 border-0 shadow-sm bg-light">
-        <div class="card-body">
-          <h4 class="card-title text-danger">Step-by-Step Kuwait Visa Stamping Process</h4>
-          <p>The Kuwait visa stamping process typically involves:</p>
-          <ul>
-            <li><strong>Document Verification</strong>: Initial check of passport and supporting papers</li>
-            <li><strong>GAMCA Medical Appointment</strong>: Mandatory medical clearance for employment visas</li>
-            <li><strong>Embassy/Consulate Submission</strong>: Kuwait Embassy Delhi or Kuwait Consulate Mumbai stamping</li>
-            <li><strong>Final Visa Stamping</strong>: Passport returned with Kuwait visa endorsement</li>
-          </ul>
-          <p>Once stamped, your visa is valid for entry and residency in Kuwait.</p>
-          <!-- SEO Keywords: Kuwait Visa Stamping Process Trichy, Kuwait Embassy Delhi Visa Stamping, Kuwait Consulate Mumbai Visa Stamping -->
-        </div>
-      </div>
-    </div>
-
-    <!-- Card 4 -->
-    <div class="col-md-6">
-      <div class="card h-100 border-0 shadow-sm bg-light">
-        <div class="card-body">
-          <h4 class="card-title text-warning">Documents Required for Kuwait Visa Stamping</h4>
-          <p>Visa stamping is often required for:</p>
-          <ul>
-            <li>📜 Valid Passport</li>
-            <li>🧾 Employment Offer Letter / Contract</li>
-            <li>🔒 Educational Certificates (for work visas)</li>
-            <li>🏠 Marriage & Birth Certificates (for family visas)</li>
-            <li>🩺 GAMCA Medical Report</li>
-          </ul>
-          <!-- SEO Keywords: Kuwait Visa Stamping Documents Trichy, Kuwait Embassy Attestation Sample, GAMCA Medical Kuwait -->
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- Quick Facts Section -->
-<section class="container my-5">
-  <div class="card border-0 shadow-sm bg-light">
-    <div class="card-body">
-      <h3 class="text-success fw-bold mb-3">✅ Quick Facts About Kuwait Visa Stamping in Trichy</h3>
-      <ul class="list-unstyled ms-3">
-        <li>⏱️ <strong>Processing Time:</strong> Typically 5–7 working days depending on embassy/consulate workload.</li>
-        <li>📜 <strong>Validity:</strong> Visa stamping is valid until the visa expiry date mentioned in the passport.</li>
-        <li>🌍 <strong>Acceptance:</strong> Stamped visas are recognized by Kuwait immigration authorities without further attestation.</li>
-        <li>📑 <strong>Common Visa Types:</strong> Employment, Student, Family, and Business visas.</li>
-        <li>📍 <strong>Where to Apply:</strong> Submit your documents through <strong>AL‑MIRAAJ Visa Services, Trichy</strong> for professional handling.</li>
-      </ul>
-      <p class="mt-3 text-muted">
-        Kuwait visa stamping in <strong>Trichy</strong> ensures smooth employment, study, and family settlement processes. 
-        With AL‑MIRAAJ, your documents are legalized quickly and reliably for hassle‑free acceptance in Kuwait.
-      </p>
-      <!-- SEO Keywords: Kuwait Visa Stamping in Trichy, Kuwait Embassy Attestation Trichy, GAMCA Medical Appointment Trichy Kuwait -->
-    </div>
-  </div>
-</section>
-
-
-</body>
 <!-- FAQ Section -->
 <section class="container my-5">
   <h3 class="text-success fw-bold mb-4">✅ Kuwait Visa Stamping in Trichy – Frequently Asked Questions</h3>
