@@ -391,30 +391,29 @@ header,
 
 
 <!-- Spacer -->
-<div class="my-5"></div>
+<div class="my-4"></div>
+
 <!-- Hero Header -->
 <header id="header" class="ex-header position-relative overflow-hidden">
-    <!-- Hero Image -->
+
+    <!-- Hero Background Image -->
     <img
         src="https://www.almiraaj.com/images/apostille-india-doorstep.webp"
-        alt="Certificate Apostille for New Zealand in Chennai - AL-MIRAAJ Apostille Services"
-        class="img-fluid w-100 hero-banner"
-    >
+        alt="New Zealand Apostille Services in Chennai - AL-MIRAAJ"
+        class="img-fluid w-100 hero-banner">
 
-    <!-- Dark Overlay -->
+    <!-- Overlay -->
     <div class="hero-overlay"></div>
 
     <!-- Content Box -->
     <div class="hero-content">
 
         <h1 class="hero-title">
-            Certificate Apostille for
-            <span>New Zealand</span>
-            in Chennai
+            New Zealand Apostille
         </h1>
 
         <p class="hero-subtitle">
-            Personal, Educational &amp; Commercial Document Apostille Services
+            Educational, Personal &amp; Commercial Documents
         </p>
 
     </div>
@@ -423,13 +422,13 @@ header,
 
 <style>
 
-/* Hero Section */
+/* HERO SECTION */
 
 .hero-banner{
     width:100%;
-    min-height:500px;
+    height:420px;
     object-fit:cover;
-    filter:brightness(45%);
+    filter:brightness(55%);
 }
 
 .hero-overlay{
@@ -438,60 +437,59 @@ header,
     left:0;
     width:100%;
     height:100%;
-    background:rgba(0,0,0,0.35);
+    background:linear-gradient(
+        rgba(0,0,0,0.20),
+        rgba(0,0,0,0.35)
+    );
     z-index:1;
 }
 
 .hero-content{
     position:absolute;
     top:50%;
-    left:50%;
-    transform:translate(-50%,-50%);
+    right:8%;
+    transform:translateY(-50%);
     z-index:2;
-    text-align:center;
-    color:#ffffff;
-    width:90%;
-    max-width:820px;
-    padding:2rem 2.5rem;
-    background:rgba(0,0,0,0.55);
-    border-radius:12px;
+    max-width:520px;
+
+    background:rgba(0,0,0,0.62);
     backdrop-filter:blur(6px);
-    box-shadow:0 8px 25px rgba(0,0,0,0.35);
-    animation:fadeInUp 1.2s ease-out;
+
+    padding:32px;
+    border-radius:12px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.25);
+
+    animation:fadeInUp 1s ease;
 }
 
 .hero-title{
     font-family:'Montserrat',sans-serif;
-    font-size:3.2rem;
+    color:#fff;
+    font-size:3rem;
     font-weight:700;
-    line-height:1.2;
-    color:#ffffff;
-    margin-bottom:1rem;
-    text-shadow:2px 2px 8px rgba(0,0,0,0.6);
-}
-
-.hero-title span{
-    color:#ffffff;
+    line-height:1.1;
+    margin-bottom:15px;
 }
 
 .hero-subtitle{
-    font-size:1.3rem;
-    font-weight:500;
     color:#f8f9fa;
-    margin-bottom:0;
-    text-shadow:1px 1px 6px rgba(0,0,0,0.7);
+    font-size:1.15rem;
+    font-weight:500;
+    margin:0;
 }
 
-/* Animation */
-
-@keyframes fadeInUp {
+@keyframes fadeInUp{
     from{
         opacity:0;
-        transform:translate(-50%,-60%);
+        transform:translateY(-40%);
     }
     to{
         opacity:1;
-        transform:translate(-50%,-50%);
+        transform:translateY(-50%);
     }
 }
 
@@ -513,18 +511,24 @@ header,
 
 /* Tablet */
 
-@media (max-width:992px){
+@media (max-width:991px){
 
     .hero-banner{
-        min-height:420px;
+        height:360px;
+    }
+
+    .hero-content{
+        right:5%;
+        max-width:450px;
+        padding:25px;
     }
 
     .hero-title{
-        font-size:2.5rem;
+        font-size:2.4rem;
     }
 
     .hero-subtitle{
-        font-size:1.1rem;
+        font-size:1rem;
     }
 }
 
@@ -533,36 +537,25 @@ header,
 @media (max-width:768px){
 
     .hero-banner{
-        min-height:360px;
+        height:300px;
     }
 
     .hero-content{
-        width:95%;
-        padding:1.25rem;
+        left:50%;
+        right:auto;
+        top:50%;
+        transform:translate(-50%,-50%);
+        width:90%;
+        max-width:90%;
+        padding:20px;
     }
 
     .hero-title{
         font-size:2rem;
-        line-height:1.25;
     }
 
     .hero-subtitle{
         font-size:0.95rem;
-    }
-}
-
-@media (max-width:576px){
-
-    .hero-banner{
-        min-height:320px;
-    }
-
-    .hero-title{
-        font-size:1.7rem;
-    }
-
-    .hero-subtitle{
-        font-size:0.9rem;
     }
 }
 
