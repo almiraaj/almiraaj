@@ -654,7 +654,6 @@
 <style>
 
 /* MAIN FRAME */
-
 .embassy-attestation-frame{
     background:#ffffff;
     border:3px solid #0b4a8b;
@@ -662,9 +661,10 @@
     padding:35px;
     position:relative;
     box-shadow:0 10px 35px rgba(0,0,0,0.08);
-    line-height:1.9;
     font-size:16px;
+    line-height:1.9;
     color:#444;
+    text-align:left;
 }
 
 .embassy-attestation-frame:before{
@@ -679,6 +679,7 @@
     pointer-events:none;
 }
 
+/* TITLE */
 .embassy-attestation-frame .frame-title{
     display:inline-block;
     background:linear-gradient(135deg,#0b4a8b,#0d62b8);
@@ -693,22 +694,25 @@
     z-index:1;
 }
 
-.embassy-attestation-frame strong{
-    color:#0b4a8b;
-}
-
+/* CONTENT */
 .embassy-attestation-frame p{
     margin-bottom:16px;
+    text-align:left;
+}
+
+.embassy-attestation-frame strong{
+    color:#0b4a8b;
 }
 
 .embassy-attestation-frame h3{
     color:#0b4a8b;
     font-size:22px;
-    font-weight:750;
+    font-weight:700;
     line-height:1.4;
     margin-bottom:16px;
 }
 
+/* LISTS */
 .embassy-attestation-frame ul{
     padding-left:22px;
     margin-bottom:18px;
@@ -724,7 +728,6 @@
 }
 
 /* MEDICAL LINK */
-
 .kuwait-medical-link{
     color:#0b4a8b !important;
     font-weight:700;
@@ -737,22 +740,22 @@
 }
 
 /* SAMPLE IMAGE */
-
 .kuwait-sample-image{
     max-width:100%;
     height:auto;
     object-fit:contain;
+    border-radius:8px;
 }
 
 /* SAMPLE BUTTON */
-
 .kuwait-sample-btn{
     background:#0b4a8b;
-    color:#ffffff;
+    color:#fff;
     border:1px solid #0b4a8b;
     padding:11px 22px;
     border-radius:7px;
     font-weight:700;
+    cursor:pointer;
     transition:all .3s ease;
 }
 
@@ -763,7 +766,6 @@
 }
 
 /* EXPANDABLE SAMPLE */
-
 #kuwaitVisaSample[hidden]{
     display:none !important;
 }
@@ -778,11 +780,10 @@
 }
 
 /* MOBILE RESPONSIVE */
-
-@media(max-width:768px){
+@media (max-width:768px){
 
     .embassy-attestation-frame{
-        padding:25px;
+        padding:20px;
         font-size:15px;
         line-height:1.8;
     }
@@ -790,8 +791,8 @@
     .embassy-attestation-frame .frame-title{
         font-size:17px;
         line-height:1.5;
-        border-radius:12px;
         padding:10px 16px;
+        border-radius:12px;
     }
 
     .embassy-attestation-frame h3{
@@ -801,21 +802,14 @@
     .kuwait-sample-btn{
         width:100%;
     }
-
 }
 
-@media(prefers-reduced-motion:reduce){
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion:reduce){
 
     .kuwait-sample-btn{
         transition:none;
     }
-
-}
-.service-content{
-    text-align:left;
-    line-height:1.8;
-    font-size:16px;
-    color:#555;
 }
 
 </style>
