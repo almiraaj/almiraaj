@@ -389,7 +389,6 @@ header,
   </a>
 </div>
 
-
 <!-- Spacer -->
 <div class="my-4"></div>
 
@@ -402,7 +401,7 @@ header,
         alt="New Zealand Apostille Services in Chennai - AL-MIRAAJ"
         class="img-fluid w-100 hero-banner">
 
-    <!-- Overlay -->
+    <!-- Light Overlay -->
     <div class="hero-overlay"></div>
 
     <!-- Content Box -->
@@ -413,8 +412,12 @@ header,
         </h1>
 
         <p class="hero-subtitle">
-            Educational, Personal &amp; Commercial Documents
+            Chennai's Trusted Apostille Service Provider
         </p>
+
+        <div class="hero-tagline">
+            Educational • Personal • Commercial Documents
+        </div>
 
     </div>
 
@@ -422,14 +425,16 @@ header,
 
 <style>
 
-/* HERO SECTION */
+/* HERO IMAGE */
 
 .hero-banner{
     width:100%;
     height:420px;
     object-fit:cover;
-    filter:brightness(55%);
+    filter:brightness(75%);
 }
+
+/* OVERLAY */
 
 .hero-overlay{
     position:absolute;
@@ -437,50 +442,71 @@ header,
     left:0;
     width:100%;
     height:100%;
-    background:linear-gradient(
-        rgba(0,0,0,0.20),
-        rgba(0,0,0,0.35)
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.10),
+        rgba(0,0,0,0.18)
     );
     z-index:1;
 }
 
+/* GLASS CARD */
+
 .hero-content{
     position:absolute;
     top:50%;
-    right:8%;
+    right:7%;
     transform:translateY(-50%);
     z-index:2;
-    max-width:520px;
 
-    background:rgba(0,0,0,0.62);
-    backdrop-filter:blur(6px);
+    max-width:400px;
 
-    padding:32px;
-    border-radius:12px;
+    background:rgba(0,32,71,0.55);
+    backdrop-filter:blur(8px);
+
+    border:1px solid rgba(255,255,255,0.12);
+
+    padding:24px 28px;
+
+    border-radius:14px;
 
     text-align:center;
 
     box-shadow:
-    0 10px 30px rgba(0,0,0,.25);
+    0 10px 30px rgba(0,0,0,.18);
 
     animation:fadeInUp 1s ease;
 }
 
+/* TITLE */
+
 .hero-title{
     font-family:'Montserrat',sans-serif;
-    color:#fff;
-    font-size:3rem;
+    font-size:2.7rem;
     font-weight:700;
     line-height:1.1;
-    margin-bottom:15px;
+    color:#ffffff;
+    margin-bottom:12px;
 }
 
+/* SUBTITLE */
+
 .hero-subtitle{
-    color:#f8f9fa;
-    font-size:1.15rem;
-    font-weight:500;
-    margin:0;
+    color:#ffffff;
+    font-size:1.05rem;
+    font-weight:600;
+    margin-bottom:10px;
 }
+
+/* TAGLINE */
+
+.hero-tagline{
+    font-size:0.95rem;
+    color:#d9e6f2;
+    letter-spacing:0.4px;
+}
+
+/* ANIMATION */
 
 @keyframes fadeInUp{
     from{
@@ -493,7 +519,7 @@ header,
     }
 }
 
-/* Breadcrumbs */
+/* BREADCRUMBS */
 
 .breadcrumbs{
     font-size:0.95rem;
@@ -509,9 +535,9 @@ header,
     text-decoration:underline;
 }
 
-/* Tablet */
+/* TABLET */
 
-@media (max-width:991px){
+@media(max-width:991px){
 
     .hero-banner{
         height:360px;
@@ -519,22 +545,17 @@ header,
 
     .hero-content{
         right:5%;
-        max-width:450px;
-        padding:25px;
+        max-width:360px;
     }
 
     .hero-title{
-        font-size:2.4rem;
-    }
-
-    .hero-subtitle{
-        font-size:1rem;
+        font-size:2.3rem;
     }
 }
 
-/* Mobile */
+/* MOBILE */
 
-@media (max-width:768px){
+@media(max-width:768px){
 
     .hero-banner{
         height:300px;
@@ -547,19 +568,23 @@ header,
         transform:translate(-50%,-50%);
         width:90%;
         max-width:90%;
-        padding:20px;
     }
 
     .hero-title{
-        font-size:2rem;
+        font-size:1.8rem;
     }
 
     .hero-subtitle{
-        font-size:0.95rem;
+        font-size:.95rem;
+    }
+
+    .hero-tagline{
+        font-size:.85rem;
     }
 }
 
 </style>
+
 <!-- Breadcrumbs --> 
  
 <div class="ex-basic-1 py-3 bg-light border-bottom"> <div class="container"> <div class="row"> <div class="col-lg-12"> <nav aria-label="breadcrumb"> <ol class="breadcrumb mb-0">
