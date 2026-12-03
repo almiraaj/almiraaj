@@ -279,129 +279,132 @@
     <i class="fab fa-whatsapp fa-2x text-success"></i>
   </a>
 </div>
-
 <!-- Spacer -->
 <div class="my-5"></div>
 
-<!-- Corporate Hero Banner -->
-<header id="header" style="position:relative; overflow:hidden;">
+<!-- Hero Banner -->
+<section id="header">
 
     <img
         src="https://www.almiraaj.com/images/malaysia-embassy-attestation-india.png"
         alt="Malaysia Embassy Attestation"
         class="img-fluid w-100"
         style="
-            min-height:450px;
+            height:450px;
             object-fit:cover;
-            filter:brightness(75%);
+            display:block;
         ">
 
-    <!-- Corporate Gradient Overlay -->
-    <div style="
-        position:absolute;
-        top:0;
-        left:0;
-        width:100%;
-        height:100%;
-        background:
-        linear-gradient(
-        90deg,
-        rgba(4,25,52,.65) 0%,
-        rgba(4,25,52,.35) 35%,
-        rgba(0,0,0,.10) 100%
-        );
-    ">
-    </div>
+</section>
 
-    <!-- Corporate Content Box -->
-    <div style="
-        position:absolute;
-        left:40px;
-        bottom:40px;
-        z-index:10;
-        max-width:600px;
-        background:rgba(255,255,255,.93);
-        padding:28px 32px;
-        border-radius:12px;
-        border-left:6px solid #198754;
-        box-shadow:0 10px 30px rgba(0,0,0,.15);
-        animation:fadeInUp 1s ease;
-    ">
+<!-- Floating Corporate Content Card -->
+<div class="container position-relative">
 
-        <div style="
-            display:inline-block;
-            background:#198754;
-            color:#fff;
-            padding:6px 15px;
-            border-radius:30px;
-            font-size:13px;
-            font-weight:600;
-            margin-bottom:15px;
-            letter-spacing:.4px;
-        ">
+    <div class="malaysia-hero-card">
+
+        <div class="hero-badge">
             MALAYSIA DOCUMENT LEGALIZATION
         </div>
 
-        <h1 style="
-            color:#0a2d56;
-            font-size:clamp(2rem,4vw,3.5rem);
-            font-weight:700;
-            line-height:1.1;
-            margin-bottom:10px;
-        ">
+        <h1>
             Malaysia Embassy Attestation
         </h1>
 
-        <p style="
-            color:#495057;
-            font-size:1.1rem;
-            margin-bottom:12px;
-        ">
-            Trusted attestation services for educational, personal and commercial documents.
+        <p>
+            Trusted attestation services for educational,
+            personal and commercial documents.
         </p>
 
-        <div style="
-            color:#198754;
-            font-weight:700;
-            font-size:14px;
-            letter-spacing:1px;
-        ">
+        <div class="hero-brand">
             AL MIRAAJ INTERNATIONAL
         </div>
 
     </div>
 
-</header>
+</div>
 
 <style>
-@keyframes fadeInUp{
-    from{
-        opacity:0;
-        transform:translateY(30px);
-    }
-    to{
-        opacity:1;
-        transform:translateY(0);
-    }
+
+/* Floating Card */
+
+.malaysia-hero-card{
+    background:#ffffff;
+    max-width:620px;
+    padding:32px;
+    margin-top:-90px;
+    position:relative;
+    z-index:10;
+    border-radius:14px;
+    border-left:5px solid #198754;
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+}
+
+/* Green Badge */
+
+.hero-badge{
+    display:inline-block;
+    background:#198754;
+    color:#fff;
+    font-size:12px;
+    font-weight:600;
+    padding:7px 16px;
+    border-radius:30px;
+    margin-bottom:18px;
+    letter-spacing:.5px;
+}
+
+/* Main Heading */
+
+.malaysia-hero-card h1{
+    color:#0a2d56;
+    font-size:clamp(2.2rem,4vw,3.8rem);
+    font-weight:700;
+    line-height:1.1;
+    margin-bottom:15px;
+}
+
+/* Description */
+
+.malaysia-hero-card p{
+    color:#5f6368;
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:18px;
+}
+
+/* Brand */
+
+.hero-brand{
+    color:#198754;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:1px;
 }
 
 /* Mobile */
+
 @media(max-width:768px){
 
     #header img{
-        min-height:350px !important;
+        height:250px !important;
     }
 
-    #header div[style*="bottom:40px"]{
-        left:15px !important;
-        right:15px !important;
-        bottom:15px !important;
-        max-width:none !important;
-        padding:20px !important;
+    .malaysia-hero-card{
+        margin-top:-50px;
+        padding:22px;
+        max-width:100%;
+    }
+
+    .malaysia-hero-card h1{
+        font-size:2rem;
+    }
+
+    .malaysia-hero-card p{
+        font-size:16px;
     }
 }
-</style>
 
+</style>
 
 <!-- Breadcrumbs -->
 <div class="ex-basic-1">
