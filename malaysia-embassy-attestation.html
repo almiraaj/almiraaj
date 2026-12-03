@@ -279,7 +279,6 @@
     <i class="fab fa-whatsapp fa-2x text-success"></i>
   </a>
 </div>
-
 <!-- Spacer -->
 <div class="my-5"></div>
 
@@ -291,7 +290,7 @@
         alt="Malaysia Embassy Attestation - Almiraaj International"
         class="img-fluid w-100"
         style="
-            height:500px;
+            height:560px;
             object-fit:cover;
             display:block;
         ">
@@ -301,20 +300,34 @@
 
         <div class="malaysia-hero-card">
 
-            <div class="hero-badge">
-                MALAYSIA EMBASSY ATTESTATION
-            </div>
+            <div class="hero-content">
 
-            <h1>
-                Malaysia Embassy Attestation
-            </h1>
+                <!-- Left Side -->
+                <div class="hero-left">
 
-            <p>
-                Trusted attestation services for educational, personal and commercial documents across India.
-            </p>
+                    <div class="hero-badge">
+                        MALAYSIA EMBASSY ATTESTATION
+                    </div>
 
-            <div class="hero-brand">
-                AL MIRAAJ INTERNATIONAL
+                    <h1>
+                        Malaysia Embassy Attestation
+                    </h1>
+
+                </div>
+
+                <!-- Right Side -->
+                <div class="hero-right">
+
+                    <p>
+                        Trusted attestation services for educational, personal and commercial documents across India.
+                    </p>
+
+                    <div class="hero-brand">
+                        AL MIRAAJ INTERNATIONAL
+                    </div>
+
+                </div>
+
             </div>
 
         </div>
@@ -325,19 +338,18 @@
 
 <style>
 
-/* HERO CARD */
+/* MAIN CARD */
 
 .malaysia-hero-card{
     position:absolute;
-    left:40px;
-    bottom:30px;
+    left:15px;
+    right:15px;
+    bottom:10px;
 
-    width:900px;
-    max-width:92%;
+    background:rgba(255,255,255,.93);
+    backdrop-filter:blur(8px);
 
-    background:rgba(255,255,255,.96);
-
-    padding:25px 35px;
+    padding:30px 35px;
 
     border-radius:14px;
 
@@ -348,87 +360,114 @@
     z-index:10;
 }
 
-/* BADGE */
+/* CONTENT LAYOUT */
+
+.hero-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+}
+
+/* LEFT COLUMN */
+
+.hero-left{
+    flex:0 0 58%;
+}
+
+/* RIGHT COLUMN */
+
+.hero-right{
+    flex:0 0 38%;
+}
+
+/* GREEN BADGE */
 
 .hero-badge{
     display:inline-block;
+
     background:#198754;
     color:#fff;
 
-    padding:6px 16px;
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:.6px;
+
+    padding:7px 16px;
 
     border-radius:30px;
 
-    font-size:12px;
-    font-weight:600;
-    letter-spacing:.5px;
-
-    margin-bottom:15px;
+    margin-bottom:18px;
 }
 
 /* TITLE */
 
-.malaysia-hero-card h1{
+.hero-left h1{
     color:#0a2d56;
-    font-size:56px;
-    font-weight:700;
-    line-height:1.1;
 
-    margin-bottom:10px;
+    font-size:60px;
+    font-weight:700;
+    line-height:1.05;
+
+    margin:0;
 }
 
 /* DESCRIPTION */
 
-.malaysia-hero-card p{
+.hero-right p{
     color:#5f6368;
 
     font-size:18px;
+    line-height:1.8;
 
-    margin-bottom:12px;
-
-    max-width:100%;
+    margin-bottom:15px;
 }
 
-/* BRAND */
+/* BRAND NAME */
 
 .hero-brand{
     color:#198754;
 
-    font-size:14px;
-
+    font-size:15px;
     font-weight:700;
 
     letter-spacing:1px;
 }
 
-
 /* MOBILE */
 
-@media (max-width:768px){
+@media(max-width:768px){
 
     #header img{
-        height:320px !important;
+        height:350px !important;
     }
 
     .malaysia-hero-card{
-
-        left:15px;
-        right:15px;
-        bottom:15px;
-
-        width:auto;
-
-        max-width:none;
-
+        left:10px;
+        right:10px;
+        bottom:10px;
         padding:18px;
     }
 
-    .malaysia-hero-card h1{
-        font-size:32px;
+    .hero-content{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
     }
 
-    .malaysia-hero-card p{
+    .hero-left,
+    .hero-right{
+        flex:100%;
+        width:100%;
+    }
+
+    .hero-left h1{
+        font-size:34px;
+    }
+
+    .hero-right p{
         font-size:15px;
+        line-height:1.6;
     }
 
     .hero-badge{
@@ -437,7 +476,6 @@
 }
 
 </style>
-
 
 <!-- Breadcrumbs -->
 <div class="ex-basic-1">
