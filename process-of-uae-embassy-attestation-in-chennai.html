@@ -167,6 +167,28 @@
     .card-title a:hover {
       text-decoration: underline;
     }
+
+/* Navbar adjustment for laptop screens */
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    .navbar-custom .navbar-brand {
+        font-size: 18px;
+        margin-right: 10px;
+    }
+
+    .navbar-custom .navbar-nav .nav-link {
+        font-size: 12px;
+        padding-left: 5px !important;
+        padding-right: 5px !important;
+        white-space: nowrap;
+    }
+
+    .navbar-custom .dropdown-toggle::after {
+        margin-left: 3px;
+    }
+
+}
+
   </style>
 </head>
 <body>
