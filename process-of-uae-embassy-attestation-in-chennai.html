@@ -189,6 +189,58 @@
 
 }
 
+/* AL-MIRAAJ – Mobile Navbar Alignment */
+@media (max-width: 767px) {
+
+    .navbar-custom {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        padding: 12px 15px;
+    }
+
+    /* Company logo and name */
+    .navbar-custom .navbar-brand {
+        flex: 0 1 auto;
+        max-width: calc(100% - 65px);
+        margin-right: 0;
+        padding: 0;
+    }
+
+    .navbar-custom .navbar-brand h3 {
+        font-size: clamp(14px, 3.2vw, 21px);
+        white-space: nowrap;
+        letter-spacing: -0.4px;
+        margin: 0;
+    }
+
+    /* Hamburger button */
+    .navbar-custom .navbar-toggler {
+        flex: 0 0 auto;
+        margin-left: auto;
+        padding: 6px 9px;
+        border: 1px solid rgba(255,255,255,0.5);
+    }
+
+    /* Collapsible menu */
+    .navbar-custom .navbar-collapse {
+        flex-basis: 100%;
+        width: 100%;
+        margin-top: 12px;
+    }
+
+    .navbar-custom .navbar-nav {
+        width: 100%;
+    }
+
+    .navbar-custom .navbar-nav .nav-link {
+        padding: 10px 5px;
+        border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+
+}
+
+
   </style>
 </head>
 <body>
