@@ -93,234 +93,374 @@
 
 <!-- Custom Styles -->
 <style>
-.navbar{
-    background-color:#00264d !important;
-}
 
-.navbar .navbar-brand h3{
-    color:#fff !important;
-    font-weight:700;
-    font-size:1.3rem;
-    margin:0;
-}
+/* =========================================
+   AL-MIRAAJ INTERNATIONAL – NAVBAR
+========================================= */
 
-.navbar .nav-link{
-    color:#fff !important;
-    transition:all .3s ease;
-}
-
-.navbar .nav-link:hover{
-    color:#c99b33 !important;
-}
-
-.dropdown-menu{
-    background-color:#00264d;
-}
-
-.dropdown-item{
-    color:#fff !important;
-}
-
-.dropdown-item:hover{
-    background-color:#c99b33;
-    color:#00264d !important;
-}
-
-header,
 .navbar,
+.navbar-custom,
 .navbar-wrapper,
-.top-bar{
-    background-color:#00264d !important;
+.top-bar {
+    background-color: #00264d !important;
 }
 
-.uae-embassy-img{
-    max-width:100%;
-    height:450px;
-    object-fit:cover;
+.navbar-custom {
+    padding: 12px 15px;
 }
 
-.card:hover{
-    transform:scale(1.02);
-    transition:all .3s ease-in-out;
-    box-shadow:0 0 15px rgba(0,0,0,.2);
+.navbar .navbar-brand h3 {
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 1.3rem;
+    margin: 0;
+    white-space: nowrap;
 }
 
-.card-title a:hover{
-    text-decoration:underline;
+.navbar .nav-link {
+    color: #ffffff !important;
+    transition: 0.3s ease-in-out;
 }
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #c99b33 !important;
+}
+
+/* Dropdown menus */
+
+.dropdown-menu {
+    background-color: #00264d !important;
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+.dropdown-item {
+    color: #ffffff !important;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+    background-color: #c99b33 !important;
+    color: #00264d !important;
+}
+
+.dropdown-divider {
+    border-top-color: rgba(255,255,255,0.15);
+}
+
+/* Hamburger button */
+
+.navbar-custom .navbar-toggler {
+    border: 1px solid rgba(255,255,255,0.5);
+    padding: 6px 10px;
+    outline: none;
+}
+
+.navbar-custom .navbar-toggler:focus {
+    box-shadow: none;
+}
+
+
+/* =========================================
+   LAPTOP SCREEN ADJUSTMENT
+   992px – 1199px
+========================================= */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    .navbar-custom {
+        padding: 10px 8px;
+        flex-wrap: nowrap;
+    }
+
+    .navbar-custom .navbar-brand {
+        margin-right: 8px;
+        flex-shrink: 0;
+    }
+
+    .navbar-custom .navbar-brand h3 {
+        font-size: 16px;
+        letter-spacing: -0.4px;
+    }
+
+    .navbar-custom .navbar-nav {
+        flex-wrap: nowrap;
+        align-items: center;
+    }
+
+    .navbar-custom .navbar-nav .nav-link {
+        font-size: 11px;
+        padding-left: 4px !important;
+        padding-right: 4px !important;
+        white-space: nowrap;
+    }
+
+    .navbar-custom .dropdown-toggle::after {
+        margin-left: 2px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE NAVBAR
+   767px AND BELOW
+========================================= */
+
+@media (max-width: 767px) {
+
+    .navbar-custom {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        padding: 12px 15px;
+        background-color: #00264d !important;
+    }
+
+    /* Company name */
+
+    .navbar-custom .navbar-brand {
+        flex: 0 1 auto;
+        max-width: calc(100% - 65px);
+        margin-right: 0;
+        padding: 0;
+    }
+
+    .navbar-custom .navbar-brand h3 {
+        font-size: clamp(14px, 3.2vw, 21px);
+        white-space: nowrap;
+        letter-spacing: -0.4px;
+        margin: 0;
+    }
+
+    /* Hamburger button */
+
+    .navbar-custom .navbar-toggler {
+        flex: 0 0 auto;
+        margin-left: auto;
+        padding: 6px 9px;
+        border: 1px solid rgba(255,255,255,0.5);
+    }
+
+    /* Expanded mobile menu */
+
+    .navbar-custom .navbar-collapse {
+        flex-basis: 100%;
+        width: 100%;
+        margin-top: 12px;
+        background-color: #00264d;
+    }
+
+    .navbar-custom .navbar-nav {
+        width: 100%;
+    }
+
+    .navbar-custom .navbar-nav .nav-link {
+        padding: 11px 8px !important;
+        font-size: 15px;
+        border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+
+    /* Mobile dropdown */
+
+    .navbar-custom .dropdown-menu {
+        background-color: #082f55 !important;
+        border: none;
+        padding-left: 12px;
+    }
+
+    .navbar-custom .dropdown-item {
+        color: #ffffff !important;
+        padding: 10px 12px;
+        white-space: normal;
+    }
+
+    .navbar-custom .dropdown-item:hover {
+        background-color: #c99b33 !important;
+        color: #00264d !important;
+    }
+
+}
+
+
+/* =========================================
+   UAE EMBASSY IMAGE
+========================================= */
+
+.uae-embassy-img {
+    max-width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+
+/* =========================================
+   CARD HOVER EFFECT
+========================================= */
+
+.card:hover {
+    transform: scale(1.02);
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.card-title a:hover {
+    text-decoration: underline;
+}
+
 </style>
 
 </head>
 <body>
 
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-md navbar-dark navbar-custom fixed-top">
+    <a class="navbar-brand logo-image" href="index.html">
+      <h3 class="logo-image">AL-MIRAAJ INTERNATIONAL</h3>
+    </a>
+
+<!-- Mobile Menu Toggle Button -->
+<button class="navbar-toggler" type="button"
+  data-bs-toggle="collapse"
+  data-bs-target="#navbarsExampleDefault"
+  aria-controls="navbarsExampleDefault"
+  aria-expanded="false"
+  aria-label="Toggle navigation">
+
+  <span class="navbar-toggler-icon"></span>
+
+</button>
 
 
-
-   <!-- Navbar -->
-
-    <nav class="navbar navbar-expand-md navbar-dark navbar-custom fixed-top">
-      <!-- Text Logo - Use this if you don't have a graphic logo -->
-      <!-- <a class="navbar-brand logo-text page-scroll" href="index.html">Aria</a> -->
-  
-      <!-- Image Logo -->
-      <a class="navbar-brand logo-image" href="index.html">
-        <h3 class="logo-image">AL-MIRAAJ INTERNATIONAL</h3> </a>
-  
-      <!-- Mobile Menu Toggle Button -->
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault"
-        aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-awesome fas fa-bars"></span>
-        <span class="navbar-toggler-awesome fas fa-times"></span>
-      </button>
-      <!-- end of mobile menu toggle button -->
-  
-      <div class="collapse navbar-collapse" id="navbarsExampleDefault">
-        <ul class="navbar-nav ml-auto">
-          <li class="nav-item">
-            <a class="nav-link page-scroll" href="./index.html#header">HOME <span class="sr-only">(current)</span></a>
-          </li>
-                <!-- Navbar Links -->
-     <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle page-scroll" href="../certificate-attestation-services-in-chennai.html"id="navbarDropdown" role="button"
-           aria-haspopup="true" aria-expanded="false"> Certificate Attestation </a>
-  <ul class="dropdown-menu" aria-labelledby="certificateDropdown">
-    <li><a class="dropdown-item" href="../birth-certificate-attestation.html">Birth Certificate Attestation</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../marriage-certificate-attestation.html">Marriage Certificate Attestation</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../degree-certificate-attestation-in-chennai.html">Educational Certificate Attestation</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../unmarriedcertificateapostille.html">Single Status Certificate Apostille / Attestation</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../how-to-get-single-status-certificate-in-chennai.html">How to Get Single Status Certificate in Chennai</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../commercial-documents-attestation.html">Commercial Documents Attestation</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../power-of-attorney-apostilleattestation-in-chennai.html">Power of Attorney Apostille/Attestation in Chennai</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../hrd-attestation-process.html">HRD Attestation Process</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../home-mantralaya-attestation.html">Home-Mantralaya Attestation</a></li>
-  </ul>
-</li>
-
-          <li class="nav-item dropdown">
-    <a class="nav-link dropdown-toggle page-scroll" href="../embassy-attestation-in-chennai.html"id="navbarDropdown" role="button"
-           aria-haspopup="true" aria-expanded="false"> Embassy Attestation </a>
-  <ul class="dropdown-menu" aria-labelledby="embassyDropdown">
-    <li><a class="dropdown-item" href="../uae-embassy-attestation.html" title="UAE Embassy Attestation">UAE Embassy Attestation</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../kuwait-embassy-attestation.html" title="Kuwait Embassy Attestation">Kuwait Embassy Attestation</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../bahrain-embassy-attestation.html" title="Bahrain Embassy Attestation">Bahrain Embassy Attestation</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../qatar-embassy-attestation.html" title="Qatar Embassy Attestation">Qatar Embassy Attestation</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../oman-embassy-attestation.html" title="Oman Embassy Attestation">Oman Embassy Attestation</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../china-embassy-attestation.html" title="China Embassy Attestation">China Embassy Attestation</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../malaysia-embassy-attestation.html" title="Malaysia Embassy Attestation">Malaysia Embassy Attestation</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../saudi-embassy-attestation-in-chennai.html" title="Saudi Embassy Attestation">Saudi Embassy Attestation</a></li>
-    <li class="dropdown-divider"></li>
-
-    <li><a class="dropdown-item" href="../egypt-embassy-attestation.html" title="Egypt Embassy Attestation">Egypt Embassy Attestation</a></li>
-  </ul>
-</li>
-
-  
-  
-  
-         <!-- Apostille MEA Dropdown -->
-<li class="nav-item dropdown">
-   <a class="nav-link dropdown-toggle page-scroll" href="../certificate-apostille-mea-in-chennai.html" id="navbarDropdown" role="button"
-            aria-haspopup="true" aria-expanded="false">Apostille MEA</a>
-  <ul class="dropdown-menu" aria-labelledby="apostilleDropdown">
-    <li><a class="dropdown-item" href="https://www.almiraaj.com/personal-certificate-apostille">Personal Certificates Apostille</a></li>
-    <li class="dropdown-divider"></li>
-    <li><a class="dropdown-item" href="https://www.almiraaj.com/degree-certificate-apostille">Educational Certificates Apostille</a></li>
-    <li class="dropdown-divider"></li>
-    <li><a class="dropdown-item" href="https://www.almiraaj.com/commercial-certificate-apostille">Commercial Certificates Apostille</a></li>
-  </ul>
-</li>
-
-<!-- Visa Services Dropdown -->
-<li class="nav-item dropdown">
-  <a class="nav-link dropdown-toggle page-scroll" href="../visa-services.html"id="navbarDropdown" role="button"
-           aria-haspopup="true" aria-expanded="false"> Visa Services </a>
-  <ul class="dropdown-menu" aria-labelledby="visaDropdown">
-    <li><a class="dropdown-item" href="../australia_visa_32.html">Australia Visa</a></li>
-    <li class="dropdown-divider"></li>
-    <li><a class="dropdown-item" href="../brunei_visa_stamping_33.html">Brunei Visa Stamping</a></li>
-    <li class="dropdown-divider"></li>
-    <li><a class="dropdown-item" href="../china-visa-services.html">China Visa Services</a></li>
-    <li class="dropdown-divider"></li>
-    <li><a class="dropdown-item" href="../dubai_tourist_visa_47.html">Dubai Tourist Visa Services</a></li>
-    <li class="dropdown-divider"></li>
-    <li><a class="dropdown-item" href="../egypt-visa-services.html">Egypt Visa Services</a></li>
-    <li class="dropdown-divider"></li>
-    <li><a class="dropdown-item" href="../japan-visa-services.html">Japan Visa Services</a></li>
-    <li class="dropdown-divider"></li>
-    <li><a class="dropdown-item" href="../kuwait_visa_stamping_28.html">Kuwait Visa Stamping</a></li>
-    <li class="dropdown-divider"></li>
-    <li><a class="dropdown-item" href="../malaysia-visa-chennai.html">Malaysia Visa Services</a></li>
-    <li class="dropdown-divider"></li>
-    <li><a class="dropdown-item" href="../saudi_visa_stamping_27.html">Saudi Visa Stamping</a></li>
-    <li class="dropdown-divider"></li>
-    <li><a class="dropdown-item" href="../singapore-visa-services.html">Singapore Tourist Visa</a></li>
-    <li class="dropdown-divider"></li>
-    <li><a class="dropdown-item" href="../sri-lanka-visa-services.html">Sri Lanka Visa Services</a></li>
-    <li class="dropdown-divider"></li>
-    <li><a class="dropdown-item" href="../thailand-visa-services-in-chennai.html">Thailand Visa Services</a></li>
-    <li class="dropdown-divider"></li>
-    <li><a class="dropdown-item" href="../taiwan-visa-services.html">Taiwan Visa Services</a></li>
-    <li class="dropdown-divider"></li>
-  </ul>
+    <div class="collapse navbar-collapse" id="navbarsExampleDefault">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link page-scroll" href="./index.html#header">HOME <span class="sr-only">(current)</span></a>
         </li>
+
+        <!-- Certificate Attestation Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle page-scroll" href="../certificate-attestation-services-in-chennai.html"
+             id="certificateDropdown" role="button" aria-haspopup="true" aria-expanded="false">
+             Certificate Attestation
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="certificateDropdown">
+            <li><a class="dropdown-item" href="../birth-certificate-attestation.html">Birth Certificate Attestation</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../marriage-certificate-attestation.html">Marriage Certificate Attestation</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../degree-certificate-attestation-in-chennai.html">Educational Certificate Attestation</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../unmarriedcertificateapostille.html">Single Status Certificate Apostille / Attestation</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../how-to-get-single-status-certificate-in-chennai.html">How to Get Single Status Certificate in Chennai</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../commercial-documents-attestation.html">Commercial Documents Attestation</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../power-of-attorney-apostilleattestation-in-chennai.html">Power of Attorney Apostille/Attestation in Chennai</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../hrd-attestation-process.html">HRD Attestation Process</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../home-mantralaya-attestation.html">Home-Mantralaya Attestation</a></li>
+          </ul>
+        </li>
+
+        <!-- Embassy Attestation Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle page-scroll" href="../embassy-attestation-in-chennai.html"
+             id="embassyDropdown" role="button" aria-haspopup="true" aria-expanded="false">
+             Embassy Attestation
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="embassyDropdown">
+            <li><a class="dropdown-item" href="../uae-embassy-attestation.html">UAE Embassy Attestation</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../kuwait-embassy-attestation.html">Kuwait Embassy Attestation</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../bahrain-embassy-attestation.html">Bahrain Embassy Attestation</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../qatar-embassy-attestation.html">Qatar Embassy Attestation</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../oman-embassy-attestation.html">Oman Embassy Attestation</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../china-embassy-attestation.html">China Embassy Attestation</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../malaysia-embassy-attestation.html">Malaysia Embassy Attestation</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../saudi-embassy-attestation-in-chennai.html">Saudi Embassy Attestation</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../egypt-embassy-attestation.html">Egypt Embassy Attestation</a></li>
+          </ul>
+        </li>
+
+        <!-- Apostille MEA Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle page-scroll" href="../certificate-apostille-mea-in-chennai.html"
+             id="apostilleDropdown" role="button" aria-haspopup="true" aria-expanded="false">
+             Apostille MEA
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="apostilleDropdown">
+            <li><a class="dropdown-item" href="https://www.almiraaj.com/personal-certificate-apostille">Personal Certificates Apostille</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="https://www.almiraaj.com/degree-certificate-apostille">Educational Certificates Apostille</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="https://www.almiraaj.com/commercial-certificate-apostille">Commercial Certificates Apostille</a></li>
+          </ul>
+        </li>
+        <!-- Visa Services Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle page-scroll" href="../visa-services.html"
+             id="visaDropdown" role="button" aria-haspopup="true" aria-expanded="false">
+             Visa Services
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="visaDropdown">
+            <li><a class="dropdown-item" href="../australia_visa_32.html">Australia Visa</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../brunei_visa_stamping_33.html">Brunei Visa Stamping</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../china-visa-services.html">China Visa Services</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../dubai_tourist_visa_47.html">Dubai Tourist Visa Services</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../egypt-visa-services.html">Egypt Visa Services</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../japan-visa-services.html">Japan Visa Services</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../kuwait_visa_stamping_28.html">Kuwait Visa Stamping</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../malaysia-visa-chennai.html">Malaysia Visa Services</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../saudi_visa_stamping_27.html">Saudi Visa Stamping</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../singapore-visa-services.html">Singapore Tourist Visa</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../sri-lanka-visa-services.html">Sri Lanka Visa Services</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../thailand-visa-services-in-chennai.html">Thailand Visa Services</a></li>
+            <li class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../taiwan-visa-services.html">Taiwan Visa Services</a></li>
+          </ul>
+        </li>
+
+        
 
         <!-- Contact -->
         <li class="nav-item">
-          <a class="nav-link page-scroll" href="https://wa.me/919087559669?text=Hi%20Almiraaj!!!" target="_blank" rel="noopener">Contact</a>
-        </li>
-
-      </ul>
-
-      <!-- WhatsApp Icon -->
-      <span class="nav-item social-icons ml-3">
-        <span class="fa-stack">
-          <a href="https://wa.me/+919176160055" target="_blank" rel="noopener">
-            <span class="hexagon"></span>
-            <i class="fab fa-whatsapp fa-stack-1x text-success"></i>
+          <a class="nav-link page-scroll" href="https://wa.me/919087559669?text=Hi%20Almiraaj!!!" target="_blank" rel="noopener">
+            Contact
           </a>
-        </span>
-      </span>
+        </li>
+      </ul>
     </div>
+  </nav>
+
+  <!-- WhatsApp Floating Widget -->
+  <div class="whatsapp-widget position-fixed" style="bottom: 20px; right: 20px;">
+    <a href="https://wa.me/+919176160055" target="_blank" rel="noopener">
+      <i class="fab fa-whatsapp fa-2x text-success"></i>
+    </a>
   </div>
-</nav>
 
-<!-- WhatsApp Floating Widget -->
-<div class="whatsapp-widget position-fixed" style="bottom: 20px; right: 20px;">
-  <a href="https://wa.me/+919176160055" target="_blank" rel="noopener">
-    <i class="fab fa-whatsapp fa-2x text-success"></i>
-  </a>
-</div>
-
+  <!-- Spacer for layout -->
 
 
 <!-- Corporate-Style Header -->
