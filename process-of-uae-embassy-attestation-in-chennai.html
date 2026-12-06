@@ -121,75 +121,121 @@
   <link rel="icon" href="/images/ALMINT.png">
 
  <!-- Custom Styles -->
-  <style>
-    .navbar {
-      background-color: #00264d !important;
-    }
-    .navbar .navbar-brand h3 {
-      color: white !important;
-      font-weight: 700;
-      font-size: 1.3rem;
-      margin: 0;
-    }
-    .navbar .nav-link {
-      color: white !important;
-      transition: 0.3s ease-in-out;
-    }
-    .navbar .nav-link:hover {
-      color: #c99b33 !important;
-    }
-    .dropdown-menu {
-      background-color: #00264d;
-    }
-    .dropdown-item {
-      color: white !important;
-    }
-    .dropdown-item:hover {
-      background-color: #c99b33;
-      color: #00264d !important;
-    }
-    header,
-    .navbar,
-    .navbar-wrapper,
-    .top-bar {
-      background-color: #00264d !important;
-    }
-    .uae-embassy-img {
-      max-width: 100%;
-      height: 450px;
-      object-fit: cover;
-    }
-    .card:hover {
-      transform: scale(1.02);
-      transition: all 0.3s ease-in-out;
-      box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
-    }
-    .card-title a:hover {
-      text-decoration: underline;
-    }
+<style>
 
-/* Navbar adjustment for laptop screens */
+/* =========================================
+   AL-MIRAAJ INTERNATIONAL – NAVBAR
+========================================= */
+
+.navbar,
+.navbar-custom,
+.navbar-wrapper,
+.top-bar {
+    background-color: #00264d !important;
+}
+
+.navbar-custom {
+    padding: 12px 15px;
+}
+
+.navbar .navbar-brand h3 {
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 1.3rem;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.navbar .nav-link {
+    color: #ffffff !important;
+    transition: 0.3s ease-in-out;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #c99b33 !important;
+}
+
+/* Dropdown menus */
+
+.dropdown-menu {
+    background-color: #00264d !important;
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+.dropdown-item {
+    color: #ffffff !important;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+    background-color: #c99b33 !important;
+    color: #00264d !important;
+}
+
+.dropdown-divider {
+    border-top-color: rgba(255,255,255,0.15);
+}
+
+/* Hamburger button */
+
+.navbar-custom .navbar-toggler {
+    border: 1px solid rgba(255,255,255,0.5);
+    padding: 6px 10px;
+    outline: none;
+}
+
+.navbar-custom .navbar-toggler:focus {
+    box-shadow: none;
+}
+
+
+/* =========================================
+   LAPTOP SCREEN ADJUSTMENT
+   992px – 1199px
+========================================= */
+
 @media (min-width: 992px) and (max-width: 1199px) {
 
+    .navbar-custom {
+        padding: 10px 8px;
+        flex-wrap: nowrap;
+    }
+
     .navbar-custom .navbar-brand {
-        font-size: 18px;
-        margin-right: 10px;
+        margin-right: 8px;
+        flex-shrink: 0;
+    }
+
+    .navbar-custom .navbar-brand h3 {
+        font-size: 16px;
+        letter-spacing: -0.4px;
+    }
+
+    .navbar-custom .navbar-nav {
+        flex-wrap: nowrap;
+        align-items: center;
     }
 
     .navbar-custom .navbar-nav .nav-link {
-        font-size: 12px;
-        padding-left: 5px !important;
-        padding-right: 5px !important;
+        font-size: 11px;
+        padding-left: 4px !important;
+        padding-right: 4px !important;
         white-space: nowrap;
     }
 
     .navbar-custom .dropdown-toggle::after {
-        margin-left: 3px;
+        margin-left: 2px;
     }
 
 }
 
-/* AL-MIRAAJ – Mobile Navbar Alignment */
+
+/* =========================================
+   MOBILE NAVBAR
+   767px AND BELOW
+========================================= */
+
 @media (max-width: 767px) {
 
     .navbar-custom {
@@ -197,9 +243,11 @@
         flex-wrap: wrap;
         align-items: center;
         padding: 12px 15px;
+        background-color: #00264d !important;
     }
 
-    /* Company logo and name */
+    /* Company name */
+
     .navbar-custom .navbar-brand {
         flex: 0 1 auto;
         max-width: calc(100% - 65px);
@@ -215,6 +263,7 @@
     }
 
     /* Hamburger button */
+
     .navbar-custom .navbar-toggler {
         flex: 0 0 auto;
         margin-left: auto;
@@ -222,11 +271,13 @@
         border: 1px solid rgba(255,255,255,0.5);
     }
 
-    /* Collapsible menu */
+    /* Expanded mobile menu */
+
     .navbar-custom .navbar-collapse {
         flex-basis: 100%;
         width: 100%;
         margin-top: 12px;
+        background-color: #00264d;
     }
 
     .navbar-custom .navbar-nav {
@@ -234,14 +285,60 @@
     }
 
     .navbar-custom .navbar-nav .nav-link {
-        padding: 10px 5px;
+        padding: 11px 8px !important;
+        font-size: 15px;
         border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+
+    /* Mobile dropdown */
+
+    .navbar-custom .dropdown-menu {
+        background-color: #082f55 !important;
+        border: none;
+        padding-left: 12px;
+    }
+
+    .navbar-custom .dropdown-item {
+        color: #ffffff !important;
+        padding: 10px 12px;
+        white-space: normal;
+    }
+
+    .navbar-custom .dropdown-item:hover {
+        background-color: #c99b33 !important;
+        color: #00264d !important;
     }
 
 }
 
 
-  </style>
+/* =========================================
+   UAE EMBASSY IMAGE
+========================================= */
+
+.uae-embassy-img {
+    max-width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+
+/* =========================================
+   CARD HOVER EFFECT
+========================================= */
+
+.card:hover {
+    transform: scale(1.02);
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.card-title a:hover {
+    text-decoration: underline;
+}
+
+</style>
+
 </head>
 <body>
 
