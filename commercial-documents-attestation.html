@@ -596,21 +596,20 @@
 <!-- =========================================
      AL-MIRAAJ INTERNATIONAL
      COMMERCIAL DOCUMENT SELECTION PANEL
-     FINAL REFINED VERSION
 ========================================= -->
 
 <style>
 
-/* Main Corporate Frame */
+/* Main Frame */
 
 .commercial-document-panel {
     max-width: 1050px;
-    margin: 30px auto;
-    padding: 25px 28px 28px;
+    margin: 25px auto;
+    padding: 23px 25px 25px;
     background: #ffffff;
     border: 1px solid #D4AF37;
     border-radius: 12px;
-    box-shadow: 0 5px 22px rgba(0,38,77,0.08);
+    box-shadow: 0 5px 20px rgba(0,38,77,0.08);
     box-sizing: border-box;
 }
 
@@ -633,7 +632,7 @@
 .commercial-panel-subtitle {
     text-align: center;
     color: #687784;
-    font-size: 14px;
+    font-size: 13px;
     line-height: 1.6;
     margin-bottom: 20px;
 }
@@ -651,45 +650,50 @@
 .commercial-document-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px 16px;
+    gap: 11px 14px;
 }
 
-/* Document Links */
+/* Blue Document Buttons */
 
 .commercial-document-link {
     display: flex;
     align-items: center;
-    min-height: 51px;
-    padding: 11px 15px;
-    background: #ffffff;
-    border: 1px solid #DCE5E9;
-    border-left: 3px solid #0B5E3C;
+    min-height: 49px;
+    padding: 11px 14px;
+    background: #0B5E9A;
+    border: 1px solid #0B5E9A;
+    border-left: 4px solid #D4AF37;
     border-radius: 7px;
-    color: #123A54 !important;
+
+    color: #FFFFFF !important;
     text-decoration: none !important;
+
     font-size: 14px;
     font-weight: 600;
     line-height: 1.45;
+
     box-sizing: border-box;
+
+    box-shadow: 0 2px 6px rgba(0,38,77,0.10);
+
     transition: background-color 0.25s ease,
                 border-color 0.25s ease,
                 box-shadow 0.25s ease,
                 transform 0.25s ease;
 }
 
-/* Main Document Icons */
+/* Document Icons */
 
 .commercial-document-link > i:first-child {
-    color: #0B5E3C;
+    color: #FFFFFF;
     font-size: 17px;
-    width: 28px;
-    flex: 0 0 28px;
+    width: 27px;
+    flex: 0 0 27px;
     text-align: center;
-    margin-right: 10px;
-    transition: color 0.25s ease;
+    margin-right: 9px;
 }
 
-/* Document Name */
+/* Document Text */
 
 .commercial-document-link span {
     flex: 1 1 auto;
@@ -699,50 +703,49 @@
 /* Right Arrow */
 
 .commercial-document-link .document-arrow {
-    color: #AAB5BD;
+    color: #F2D77D;
     font-size: 12px;
     width: auto;
     flex: 0 0 auto;
-    margin: 0 0 0 auto;
+    margin-left: auto;
     padding-left: 8px;
-    transition: color 0.25s ease,
-                transform 0.25s ease;
+    transition: transform 0.25s ease;
 }
 
 /* Hover Effect */
 
 .commercial-document-link:hover {
-    background: #F7FAF8;
-    border-color: #D4AF37;
+    background: #00264D;
+    border-color: #00264D;
     border-left-color: #D4AF37;
-    color: #00264D !important;
+    color: #FFFFFF !important;
     transform: translateY(-2px);
-    box-shadow: 0 5px 13px rgba(0,38,77,0.09);
+    box-shadow: 0 5px 13px rgba(0,38,77,0.20);
 }
 
 .commercial-document-link:hover > i:first-child {
-    color: #B58B24;
+    color: #D4AF37;
 }
 
 .commercial-document-link:hover .document-arrow {
-    color: #B58B24;
+    color: #D4AF37;
     transform: translateX(3px);
 }
 
-/* Keyboard Accessibility */
+/* Keyboard Focus */
 
 .commercial-document-link:focus-visible {
-    outline: 2px solid #D4AF37;
+    outline: 3px solid #D4AF37;
     outline-offset: 3px;
 }
 
-/* Tablet and Mobile */
+/* Mobile Layout */
 
 @media (max-width: 767px) {
 
     .commercial-document-panel {
         margin: 20px auto;
-        padding: 20px 15px;
+        padding: 20px 14px;
     }
 
     .commercial-panel-heading {
@@ -750,7 +753,7 @@
     }
 
     .commercial-panel-subtitle {
-        font-size: 13px;
+        font-size: 12px;
     }
 
     .commercial-document-grid {
@@ -784,15 +787,11 @@
 </style>
 
 
-<!-- =========================================
-     COMMERCIAL DOCUMENT SELECTION
-========================================= -->
+<!-- COMMERCIAL DOCUMENT SELECTION PANEL -->
 
 <section class="container my-4">
 
     <div class="commercial-document-panel">
-
-        <!-- Heading -->
 
         <h4 class="commercial-panel-heading">
             <i class="fas fa-file-signature"></i>
@@ -806,104 +805,78 @@
             for Business and Corporate Documents
         </p>
 
-
-        <!-- Document Links -->
-
         <div class="commercial-document-grid">
 
-            <!-- 1. Certificate of Incorporation -->
+            <!-- 1 -->
 
             <a href="https://www.almiraaj.com/commercial-documents-attestation"
                class="commercial-document-link">
-
                 <i class="fas fa-building"></i>
                 <span>Certificate of Incorporation</span>
                 <i class="fas fa-chevron-right document-arrow"></i>
-
             </a>
 
-
-            <!-- 2. MOA & AOA -->
+            <!-- 2 -->
 
             <a href="https://www.almiraaj.com/commercial-documents-attestation"
                class="commercial-document-link">
-
                 <i class="fas fa-file-alt"></i>
                 <span>Memorandum & Articles of Association (MoA & AoA)</span>
                 <i class="fas fa-chevron-right document-arrow"></i>
-
             </a>
 
-
-            <!-- 3. Board Resolution -->
+            <!-- 3 -->
 
             <a href="https://www.almiraaj.com/commercial-documents-attestation"
                class="commercial-document-link">
-
                 <i class="fas fa-gavel"></i>
                 <span>Board Resolution</span>
                 <i class="fas fa-chevron-right document-arrow"></i>
-
             </a>
 
-
-            <!-- 4. Power of Attorney -->
+            <!-- 4 -->
 
             <a href="https://www.almiraaj.com/power-of-attorney-apostilleattestation-in-chennai"
                class="commercial-document-link">
-
                 <i class="fas fa-file-signature"></i>
                 <span>Power of Attorney</span>
                 <i class="fas fa-chevron-right document-arrow"></i>
-
             </a>
 
-
-            <!-- 5. Partnership Deed -->
+            <!-- 5 -->
 
             <a href="https://www.almiraaj.com/commercial-documents-attestation"
                class="commercial-document-link">
-
                 <i class="fas fa-handshake"></i>
                 <span>Partnership Deed</span>
                 <i class="fas fa-chevron-right document-arrow"></i>
-
             </a>
 
-
-            <!-- 6. Invoices & Bills of Lading -->
+            <!-- 6 -->
 
             <a href="https://www.almiraaj.com/commercial-documents-attestation"
                class="commercial-document-link">
-
                 <i class="fas fa-file-invoice"></i>
                 <span>Invoices & Bills of Lading</span>
                 <i class="fas fa-chevron-right document-arrow"></i>
-
             </a>
 
-
-            <!-- 7. Audit Reports -->
+            <!-- 7 -->
 
             <a href="https://www.almiraaj.com/commercial-documents-attestation"
                class="commercial-document-link">
-
                 <i class="fas fa-chart-line"></i>
                 <span>Audit Reports & Financial Statements</span>
                 <i class="fas fa-chevron-right document-arrow"></i>
-
             </a>
 
-
-            <!-- 8. Employment Contracts -->
+            <!-- 8 -->
 
             <a href="https://www.almiraaj.com/commercial-documents-attestation"
                class="commercial-document-link">
-
                 <i class="fas fa-briefcase"></i>
                 <span>Employment Contracts</span>
                 <i class="fas fa-chevron-right document-arrow"></i>
-
             </a>
 
         </div>
