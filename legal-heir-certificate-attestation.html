@@ -652,135 +652,322 @@
 
 
 
-
-<!-- LEGAL HEIR CERTIFICATE - PURPOSES PANEL -->
+<!-- =========================================
+ AL-MIRAAJ INTERNATIONAL
+ LEGAL HEIR CERTIFICATE
+ APOSTILLE & ATTESTATION SELECTION PANEL
+========================================= -->
 
 <style>
-.heir-purpose-section {
-    max-width: 1100px;
-    margin: 20px auto;
-    padding: 12px 10px;
-    background: #F8FAFC;
-    border-radius: 8px;
+
+/* MAIN PANEL */
+
+.legal-heir-document-panel {
+    max-width: 1050px;
+    margin: 25px auto;
+    padding: 23px 25px 25px;
+    background: #ffffff;
+    border: 1px solid #D4AF37;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,38,77,0.08);
     box-sizing: border-box;
 }
 
-.heir-purpose-heading {
+/* HEADING */
+
+.legal-heir-panel-heading {
     text-align: center;
-    color: #263746;
-    font-size: 19px;
+    color: #00264D;
+    font-size: 21px;
     font-weight: 700;
-    margin: 0 0 20px;
-    line-height: 1.5;
-}
-
-.heir-purpose-heading i {
-    margin-right: 7px;
-    color: #0B5E9A;
-}
-
-.heir-purpose-list {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px 15px;
-}
-
-.heir-purpose-item {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 9px 13px;
-    min-height: 39px;
-    border: 1px solid #3986D8;
-    border-radius: 7px;
-    background: #FFFFFF;
-    color: #3279C5 !important;
-    text-decoration: none !important;
-    font-size: 14px;
-    font-weight: 400;
     line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+.legal-heir-panel-heading i {
+    color: #0B5E3C;
+    margin-right: 8px;
+}
+
+.legal-heir-panel-subtitle {
     text-align: center;
-    box-sizing: border-box;
-    transition: all 0.2s ease;
+    color: #687784;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 12px;
 }
 
-.heir-purpose-item:hover {
+.legal-heir-heading-line {
+    width: 65px;
+    height: 3px;
+    background: #D4AF37;
+    border-radius: 5px;
+    margin: 12px auto 20px;
+}
+
+/* SERVICE GRID */
+
+.legal-heir-document-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px 14px;
+}
+
+/* BLUE SERVICE BUTTONS */
+
+.legal-heir-document-link {
+    display: flex;
+    align-items: center;
+    min-height: 49px;
+    padding: 11px 14px;
     background: #0B5E9A;
-    border-color: #0B5E9A;
+    border: 1px solid #0B5E9A;
+    border-left: 4px solid #D4AF37;
+    border-radius: 7px;
+
     color: #FFFFFF !important;
-    box-shadow: 0 3px 9px rgba(0,38,77,0.12);
+    text-decoration: none !important;
+
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.45;
+
+    box-sizing: border-box;
+
+    box-shadow: 0 2px 6px rgba(0,38,77,0.10);
+
+    transition: background-color 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease,
+                transform 0.25s ease;
 }
 
-.heir-purpose-item:focus-visible {
+/* LEFT ICON */
+
+.legal-heir-document-link > i:first-child {
+    color: #FFFFFF;
+    font-size: 17px;
+    width: 27px;
+    flex: 0 0 27px;
+    text-align: center;
+    margin-right: 9px;
+}
+
+/* BUTTON TEXT */
+
+.legal-heir-document-link span {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+/* RIGHT ARROW */
+
+.legal-heir-document-link .legal-heir-arrow {
+    color: #F2D77D;
+    font-size: 12px;
+    width: auto;
+    flex: 0 0 auto;
+    margin-left: auto;
+    padding-left: 8px;
+    transition: transform 0.25s ease;
+}
+
+/* HOVER */
+
+.legal-heir-document-link:hover {
+    background: #00264D;
+    border-color: #00264D;
+    border-left-color: #D4AF37;
+    color: #FFFFFF !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 13px rgba(0,38,77,0.20);
+}
+
+.legal-heir-document-link:hover > i:first-child {
+    color: #D4AF37;
+}
+
+.legal-heir-document-link:hover .legal-heir-arrow {
+    color: #D4AF37;
+    transform: translateX(3px);
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.legal-heir-document-link:focus-visible {
     outline: 3px solid #D4AF37;
     outline-offset: 3px;
 }
 
-@media (max-width: 767px) {
-    .heir-purpose-section {
-        padding: 12px 8px;
-    }
+/* BOTTOM NOTE */
 
-    .heir-purpose-heading {
-        font-size: 17px;
-        margin-bottom: 16px;
-    }
-
-    .heir-purpose-list {
-        gap: 9px;
-    }
-
-    .heir-purpose-item {
-        font-size: 13px;
-        padding: 8px 10px;
-    }
+.legal-heir-panel-note {
+    margin-top: 18px;
+    padding: 12px 15px;
+    background: #f1f7f3;
+    border-left: 3px solid #D4AF37;
+    border-radius: 5px;
+    color: #53615b;
+    font-size: 12px;
+    line-height: 1.7;
+    text-align: center;
 }
+
+.legal-heir-panel-note strong {
+    color: #0B5E3C;
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+    .legal-heir-document-panel {
+        margin: 20px auto;
+        padding: 20px 14px;
+    }
+
+    .legal-heir-panel-heading {
+        font-size: 19px;
+    }
+
+    .legal-heir-panel-subtitle {
+        font-size: 12px;
+    }
+
+    .legal-heir-document-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .legal-heir-document-link {
+        min-height: 48px;
+        padding: 11px 12px;
+        font-size: 13px;
+    }
+
+}
+
+/* REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
-    .heir-purpose-item {
-        transition: none;
+
+    .legal-heir-document-link,
+    .legal-heir-document-link i {
+        transition: none !important;
     }
+
+    .legal-heir-document-link:hover {
+        transform: none;
+    }
+
 }
+
 </style>
 
-<section class="heir-purpose-section">
 
-    <h4 class="heir-purpose-heading">
-        <i class="fas fa-scroll"></i>
-        Purposes of Legal Heir Certificate Attestation
-    </h4>
+<!-- =========================================
+ LEGAL HEIR CERTIFICATE SERVICE PANEL
+========================================= -->
 
-    <div class="heir-purpose-list">
+<section class="legal-heir-document-panel">
 
-        <a href="#attestation-process" class="heir-purpose-item">
-            Inheritance of Property Overseas
+    <!-- HEADING -->
+
+    <h3 class="legal-heir-panel-heading">
+        <i class="fas fa-file-signature"></i>
+        Legal Heir Certificate – Apostille & Attestation
+    </h3>
+
+    <p class="legal-heir-panel-subtitle">
+        Select your required document authentication,
+        MEA Apostille or Embassy Legalization assistance.
+    </p>
+
+    <div class="legal-heir-heading-line"></div>
+
+
+    <!-- SERVICE BUTTONS -->
+
+    <div class="legal-heir-document-grid">
+
+        <!-- APOSTILLE -->
+
+        <a href="https://wa.me/919840039665?text=I%20need%20Legal%20Heir%20Certificate%20Apostille%20assistance."
+           target="_blank"
+           rel="noopener"
+           class="legal-heir-document-link">
+
+            <i class="fas fa-stamp"></i>
+
+            <span>Legal Heir Certificate Apostille</span>
+
+            <i class="fas fa-chevron-right legal-heir-arrow"></i>
+
         </a>
 
-        <a href="#attestation-process" class="heir-purpose-item">
-            Transfer of Bank Accounts & Financial Assets
+
+        <!-- MEA ATTESTATION -->
+
+        <a href="https://wa.me/919840039665?text=I%20need%20MEA%20Attestation%20for%20my%20Legal%20Heir%20Certificate."
+           target="_blank"
+           rel="noopener"
+           class="legal-heir-document-link">
+
+            <i class="fas fa-landmark"></i>
+
+            <span>MEA Attestation & Authentication</span>
+
+            <i class="fas fa-chevron-right legal-heir-arrow"></i>
+
         </a>
 
-        <a href="#attestation-process" class="heir-purpose-item">
-            Insurance & Pension Settlements
+
+        <!-- EMBASSY ATTESTATION -->
+
+        <a href="https://wa.me/919840039665?text=I%20need%20Embassy%20Attestation%20for%20my%20Legal%20Heir%20Certificate."
+           target="_blank"
+           rel="noopener"
+           class="legal-heir-document-link">
+
+            <i class="fas fa-passport"></i>
+
+            <span>Embassy & Consulate Attestation</span>
+
+            <i class="fas fa-chevron-right legal-heir-arrow"></i>
+
         </a>
 
-        <a href="#attestation-process" class="heir-purpose-item">
-            Succession & Probate Proceedings Abroad
-        </a>
 
-        <a href="#attestation-process" class="heir-purpose-item">
-            Government & Administrative Approvals Abroad
-        </a>
+        <!-- DOCUMENT REQUIREMENTS -->
 
-        <a href="#attestation-process" class="heir-purpose-item">
-            Cross-Border Family Settlements
+        <a href="https://wa.me/919840039665?text=Please%20share%20the%20document%20requirements%20for%20Legal%20Heir%20Certificate%20Attestation."
+           target="_blank"
+           rel="noopener"
+           class="legal-heir-document-link">
+
+            <i class="fas fa-folder-open"></i>
+
+            <span>Documents & Processing Requirements</span>
+
+            <i class="fas fa-chevron-right legal-heir-arrow"></i>
+
         </a>
 
     </div>
 
-</section>
 
+    <!-- BOTTOM NOTE -->
+
+    <div class="legal-heir-panel-note">
+
+        <strong>Need Assistance?</strong>
+        Contact Almiraaj International for guidance on
+        Legal Heir Certificate Apostille, MEA Attestation
+        and Embassy Legalization procedures.
+
+    </div>
+
+</section>
 
 <!-- =========================================
      AL-MIRAAJ INTERNATIONAL
