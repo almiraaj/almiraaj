@@ -330,61 +330,136 @@
   </a>
 </div>
 
+<header id="header" class="malaysia-hero">
 
-<!-- Corporate-Style Header with Enhanced Readability -->
-<header id="header" class="ex-header text-center py-5" style="position: relative; overflow: hidden;">
-  <div style="position: relative;">
-    <img 
-      src="https://www.almiraaj.com/images/malaysia-tourism-2027.png" 
-      alt="Malaysia Visa Services - Almiraaj International" 
-      class="img-fluid w-100" 
-      style="filter: brightness(50%);" />
+    <img src="https://www.almiraaj.com/images/malaysia-tourism-2027.png"
+         alt="Malaysia Tourist Visa Services Chennai"
+         class="hero-image">
 
-    <!-- Overlay for better text contrast -->
-    <div style="
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: rgba(0, 0, 0, 0.4);
-      z-index: 1;
-    "></div>
+    <div class="hero-overlay"></div>
 
-    <!-- Centered Text Block -->
-    <div style="
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      z-index: 2;
-      color: #fff;
-      padding: 1rem 2rem;
-      background: rgba(0, 0, 0, 0.5);
-      border-radius: 8px;
-      backdrop-filter: blur(4px);
-      text-shadow: 1px 1px 6px rgba(0,0,0,0.7);
-      animation: fadeInUp 1.2s ease-out;
-    ">
-      <h1 class="display-5 fw-bold mb-2">Malaysia Visa Services</h1>
-      <p class="lead mb-0"> by <strong>Almiraaj International</strong></p>
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            Malaysia Tourist Visa • Tour Packages • MDAC Assistance
+        </span>
+
+        <h1>
+            Malaysia Tourist Visa Services
+        </h1>
+
+        <p>
+            Tour Packages, Flights, Hotels & Travel Assistance from Chennai
+        </p>
+
+        <a href="https://wa.me/919176160055"
+           class="hero-btn"
+           target="_blank">
+           Enquire Now
+        </a>
+
     </div>
-  </div>
+
 </header>
 
 <style>
-@keyframes fadeInUp {
-  0% {
-    opacity: 0;
-    transform: translate(-50%, -60%);
-  }
-  100% {
-    opacity: 1;
-    transform: translate(-50%, -50%);
-  }
-}
-</style>
 
+.malaysia-hero{
+    position:relative;
+    overflow:hidden;
+}
+
+.hero-image{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+.hero-overlay{
+    position:absolute;
+    inset:0;
+    background:
+    linear-gradient(
+      rgba(0,0,0,0.25),
+      rgba(0,0,0,0.35)
+    );
+}
+
+.hero-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    width:90%;
+    max-width:850px;
+    z-index:2;
+}
+
+.hero-tag{
+    display:inline-block;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(4px);
+    color:#fff;
+    padding:8px 18px;
+    border-radius:50px;
+    font-size:14px;
+    margin-bottom:18px;
+    border:1px solid rgba(255,255,255,0.25);
+}
+
+.hero-content h1{
+    color:#fff;
+    font-size:60px;
+    font-weight:800;
+    line-height:1.1;
+    margin-bottom:15px;
+    text-shadow:0 2px 10px rgba(0,0,0,0.4);
+}
+
+.hero-content p{
+    color:#fff;
+    font-size:22px;
+    margin-bottom:25px;
+    text-shadow:0 2px 10px rgba(0,0,0,0.4);
+}
+
+.hero-btn{
+    display:inline-block;
+    background:#25d366;
+    color:#fff;
+    text-decoration:none;
+    padding:14px 32px;
+    border-radius:50px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+    background:#1fb956;
+    color:#fff;
+}
+
+@media(max-width:768px){
+
+    .hero-content h1{
+        font-size:32px;
+    }
+
+    .hero-content p{
+        font-size:16px;
+    }
+
+    .hero-tag{
+        font-size:12px;
+    }
+
+    .hero-btn{
+        padding:10px 22px;
+    }
+}
+
+</style>
 
 <!-- Breadcrumbs -->
 <div class="ex-basic-1">
