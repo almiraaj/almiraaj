@@ -559,7 +559,6 @@
     </div>
   </div>
 </section>
-
 <style>
 /* Malaysia Visa Section */
 
@@ -568,7 +567,7 @@
     border-radius:18px;
     padding:30px;
     background:#fff;
-    box-shadow:0 3px 12px rgba(0,0,0,0.08);
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
 }
 
 .malaysia-title{
@@ -594,22 +593,46 @@
     text-align:justify;
 }
 
+.services-heading{
+    font-size:20px;
+    font-weight:700;
+    color:#0d4f9a;
+    margin:25px 0 15px;
+}
+
 .malaysia-services{
     list-style:none;
     padding:0;
-    margin:20px 0;
+    margin:0;
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px;
 }
 
 .malaysia-services li{
-    padding:8px 0;
-    font-size:16px;
+    display:flex;
+    align-items:center;
+    background:#f8fafc;
+    border:1px solid #e5e7eb;
+    border-radius:10px;
+    padding:14px 16px;
+    font-size:15px;
+    font-weight:600;
     color:#333;
-    font-weight:500;
+    transition:all .3s ease;
+}
+
+.malaysia-services li:hover{
+    background:#f0f7ff;
+    border-color:#0d4f9a;
+    transform:translateY(-2px);
 }
 
 .malaysia-services li i{
     color:#28a745;
     margin-right:10px;
+    font-size:16px;
+    flex-shrink:0;
 }
 
 .malaysia-image{
@@ -617,8 +640,8 @@
 }
 
 .malaysia-image img{
-    max-width:450px;
     width:100%;
+    max-width:450px;
     border-radius:15px;
     box-shadow:0 8px 20px rgba(0,0,0,0.12);
 }
@@ -627,14 +650,16 @@
     margin-top:12px;
     font-size:14px;
     color:#666;
+    line-height:1.6;
 }
 
 .travel-note{
     background:#f8fafc;
     border-left:4px solid #0d4f9a;
     padding:18px;
-    margin-top:20px;
+    margin-top:30px;
     border-radius:8px;
+    line-height:1.8;
 }
 
 @media (max-width:991px){
@@ -650,11 +675,11 @@
     }
 
     .malaysia-image{
-        margin-top:25px;
+        margin-top:30px;
     }
 
-    .malaysia-services li{
-        font-size:15px;
+    .malaysia-services{
+        grid-template-columns:1fr;
     }
 }
 </style>
@@ -682,15 +707,19 @@
                         At <strong>AL-MIRAAJ International</strong>, we provide complete Malaysia travel assistance including holiday planning, Malaysia Digital Arrival Card (MDAC) guidance, flight reservations, hotel bookings, travel insurance, airport transfers, sightseeing arrangements, and customized Malaysia tour packages from Chennai and across Tamil Nadu.
                     </p>
 
+                    <div class="services-heading">
+                        Our Malaysia Travel Services
+                    </div>
+
                     <ul class="malaysia-services">
-                        <li><i class="fas fa-check-square"></i> Malaysia Tourist Visa Guidance</li>
-                        <li><i class="fas fa-check-square"></i> Malaysia Digital Arrival Card (MDAC) Assistance</li>
-                        <li><i class="fas fa-check-square"></i> Malaysia Family Holiday Packages</li>
-                        <li><i class="fas fa-check-square"></i> Kuala Lumpur City Tour Packages</li>
-                        <li><i class="fas fa-check-square"></i> Langkawi Island Holidays</li>
-                        <li><i class="fas fa-check-square"></i> Genting Highlands Tour Packages</li>
-                        <li><i class="fas fa-check-square"></i> Flight & Hotel Reservations</li>
-                        <li><i class="fas fa-check-square"></i> Travel Insurance Assistance</li>
+                        <li><i class="fas fa-check-circle"></i> Malaysia Tourist Visa Guidance</li>
+                        <li><i class="fas fa-check-circle"></i> MDAC Assistance</li>
+                        <li><i class="fas fa-check-circle"></i> Family Holiday Packages</li>
+                        <li><i class="fas fa-check-circle"></i> Kuala Lumpur City Tours</li>
+                        <li><i class="fas fa-check-circle"></i> Langkawi Island Holidays</li>
+                        <li><i class="fas fa-check-circle"></i> Genting Highlands Tours</li>
+                        <li><i class="fas fa-check-circle"></i> Flight & Hotel Reservations</li>
+                        <li><i class="fas fa-check-circle"></i> Travel Insurance Assistance</li>
                     </ul>
 
                 </div>
@@ -719,7 +748,7 @@
             Travellers visiting Malaysia should carry a valid passport, confirmed return or onward travel arrangements, accommodation details, and complete the required Malaysia Digital Arrival Card (MDAC) before arrival. Immigration requirements may change periodically, and travellers should verify current travel requirements before departure.
         </div>
 
-        <div class="malaysia-content mt-3">
+        <div class="malaysia-content mt-4">
             <p class="mb-0">
                 With years of experience in international travel services, <strong>AL-MIRAAJ International</strong> provides reliable assistance for Malaysia holiday planning, hotel bookings, sightseeing arrangements, family vacations, honeymoon tours, and complete travel support from Chennai and throughout Tamil Nadu.
             </p>
